@@ -1,36 +1,118 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🏥 Hospital Appointment System
 
-## Getting Started
+A modern Hospital Appointment System built with Next.js and Supabase. It streamlines appointment scheduling, patient management, medical records, and prescription tracking through a secure, responsive, and user-friendly interface.
 
-First, run the development server:
+---
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+# 📸 Preview
+
+<p align="center">
+  <img src="images/1st.png" width="48%" alt="Application Screenshot">
+  <img src="images/2st.png" width="48%" alt="Application Screenshot">
+</p>
+
+<p align="center">
+  <img src="images/3st.png" width="48%" alt="Application Screenshot">
+  <img src="images/4st.png" width="48%" alt="Application Screenshot">
+</p>
+
+<p align="center">
+  <img src="images/5st.png" width="48%" alt="Application Screenshot">
+  <img src="images/6st.png" width="48%" alt="Application Screenshot">
+</p>
+
+<p align="center">
+  <img src="images/7st.png" width="48%" alt="Application Screenshot">
+  <img src="images/8st.png" width="48%" alt="Application Screenshot">
+</p>
+
+
+
+---
+
+# ✨ Features
+
+* Secure authentication with Supabase Auth
+* Role-based access control
+* Responsive dashboards
+* Appointment scheduling
+* Doctor and patient management
+* Medical records
+* Prescription management
+* Notifications
+* Analytics dashboard
+* Search and filtering
+* Row Level Security
+* Dark mode
+* Mobile-friendly interface
+
+---
+
+# 🚀 Tech Stack
+
+* Next.js 15
+* TypeScript
+* Tailwind CSS
+* shadcn/ui
+* Supabase
+* PostgreSQL
+* Supabase Auth
+* Supabase Storage
+* Recharts
+* Lucide React
+
+---
+
+# 🗄 Database
+
+The application uses only nine database tables.
+
+| Table             | Description            |
+| ----------------- | ---------------------- |
+| profiles          | User information       |
+| doctor_profiles   | Doctor details         |
+| patients          | Patient information    |
+| appointments      | Appointment scheduling |
+| medical_records   | Medical history        |
+| prescriptions     | Prescription records   |
+| notifications     | User notifications     |
+| hospital_settings | Hospital configuration |
+| audit_logs        | Activity history       |
+
+---
+
+# 🔒 Security
+
+* Supabase Authentication
+* Row Level Security
+* Role-based authorization
+* Protected routes
+* Zod validation
+* Secure Server Actions
+
+---
+
+# 📁 Project Structure
+
+```text
+app/
+components/
+actions/
+hooks/
+lib/
+types/
+utils/
+public/
+supabase/
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+---
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+# ⚙️ Installation
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
-## Learn More
+---
 
-To learn more about Next.js, take a look at the following resources:
+# 📄 License
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+MIT License.
